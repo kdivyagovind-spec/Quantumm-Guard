@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Guard",
+  "description": "Post-Quantum Cryptography Readiness and Assessment Dashboard for evaluating cryptographic inventories and planning NIST-standardized PQC migrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

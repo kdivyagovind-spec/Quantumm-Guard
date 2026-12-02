@@ -1,0 +1,215 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-warning: #854D0E;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #713F12;
+
+  --color-success: #166534;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-light-primary: #001542;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #162A5A;
+  --color-light-on-primary-container: #DAE1FF;
+  --color-light-secondary: #675491;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #EADDFF;
+  --color-light-on-secondary-container: #37255F;
+  --color-light-tertiary: #4B5D8F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #DAE1FF;
+  --color-light-on-tertiary-container: #011848;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FBF8FD;
+  --color-light-on-background: #1B1B1F;
+  --color-light-surface: #FBF8FD;
+  --color-light-surface-dim: #DBD9DE;
+  --color-light-surface-bright: #FBF8FD;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3F8;
+  --color-light-surface-container: #EFEDF2;
+  --color-light-surface-container-high: #E9E7EC;
+  --color-light-surface-container-highest: #E3E2E6;
+  --color-light-on-surface: #1B1B1F;
+  --color-light-surface-variant: #E1E2ED;
+  --color-light-on-surface-variant: #44464F;
+  --color-light-outline: #757680;
+  --color-light-outline-variant: #C5C6D0;
+  --color-light-inverse-surface: #303034;
+  --color-light-inverse-on-surface: #F2F0F5;
+  --color-light-inverse-primary: #B3C5FF;
+
+  --color-dark-primary: #B3C5FF;
+  --color-dark-on-primary: #1A2E5E;
+  --color-dark-primary-container: #162A5A;
+  --color-dark-on-primary-container: #DAE1FF;
+  --color-dark-secondary: #D1BCFF;
+  --color-dark-on-secondary: #37255F;
+  --color-dark-secondary-container: #4E3C77;
+  --color-dark-on-secondary-container: #EADDFF;
+  --color-dark-tertiary: #98AAE2;
+  --color-dark-on-tertiary: #011848;
+  --color-dark-tertiary-container: #334576;
+  --color-dark-on-tertiary-container: #DAE1FF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #121317;
+  --color-dark-on-background: #E3E2E6;
+  --color-dark-surface: #121317;
+  --color-dark-surface-dim: #121317;
+  --color-dark-surface-bright: #39393D;
+  --color-dark-surface-container-lowest: #0D0E11;
+  --color-dark-surface-container-low: #1B1B1F;
+  --color-dark-surface-container: #1F1F23;
+  --color-dark-surface-container-high: #292A2D;
+  --color-dark-surface-container-highest: #343438;
+  --color-dark-on-surface: #E3E2E6;
+  --color-dark-surface-variant: #44464F;
+  --color-dark-on-surface-variant: #C5C6D0;
+  --color-dark-outline: #8F909A;
+  --color-dark-outline-variant: #44464F;
+  --color-dark-inverse-surface: #E3E2E6;
+  --color-dark-inverse-on-surface: #303034;
+  --color-dark-inverse-primary: #4B5D8F;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Red Hat Text", sans-serif;
+  --font-headline: "Red Hat Text", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 26px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-headline-md {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: -0.1px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+  }
+  .text-mono-md {
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-mono-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .duration-state-change {
+    transition-duration: 100ms;
+  }
+  .duration-surface-enter {
+    transition-duration: 180ms;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
